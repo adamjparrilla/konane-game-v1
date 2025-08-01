@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Konane Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav id="top-nav">
+    <div class="nav-content">
+      <img src="images/logo.jpeg" alt="Game Logo" id="nav-logo" />
+      <ul class="nav-links">
+        <li><a href="index.html">Nā Lula</a></li>
+        <li><a href="how-to-play.html">Moʻolelo</a></li>
+        <li><a href="about.html">E pili ana iā mākou</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="main-container">
+    <div id="turn-indicator-panel">
+      <h4>Current Turn</h4>
+      <img id="turn-indicator" src="images/black-piece.png" alt="Current Turn" />
+      <div id="turn-label">Black</div>
+    </div>
+
+    <div id="left-panel">
+      <div id="message" class="hidden"></div>
+      <div id="konane-board"></div>
+      <button id="reset-button">Reset Game</button>
+    </div>
+
+    <div id="right-panel">
+      <h3>Papamū:</h3>
+      <button class="size-btn" data-size="6">6x6</button>
+      <button class="size-btn" data-size="8">8x8</button>
+      <button class="size-btn" data-size="10">10x10</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
